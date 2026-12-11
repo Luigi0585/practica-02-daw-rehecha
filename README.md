@@ -16,3 +16,9 @@ Se conecta por SSH a dicha instancia.
 
 Se clona el repositorio dentro de SSH.
 ![ssh2](images/ssh2.png)
+
+Se accede al repositorio SSH (como puede verse, no está "al día" con lo que se ha hecho aquí, así que tendré que actualizarlo):
+![ssh3](images/ssh3.png)
+
+NOTA: Se han tenido que comentar los Hosts anteriores dentro de .config porque compartían nombre, lo que generaba un conflicto que impedía conectarse a SSH.
+![correccion](images/correccion.png)
