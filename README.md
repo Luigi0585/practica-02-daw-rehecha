@@ -13,3 +13,6 @@ Se crea una nueva dirección elástica (el proceso es exacamente el mismo que en
 
 Se conecta por SSH a dicha instancia.
 ![ssh1](images/ssh1.png)
+
+Se clona el repositorio dentro de SSH.
+![ssh2](images/ssh2.png)
