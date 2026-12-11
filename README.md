@@ -23,5 +23,5 @@ Se accede al repositorio SSH (como puede verse, no está "al día" con lo que se
 NOTA: Se han tenido que comentar los Hosts anteriores dentro de .config porque compartían nombre, lo que generaba un conflicto que impedía conectarse a SSH.
 ![correccion](images/correccion.png)
 
-Para corregir el desfase, se introduce git pull dentro de la terminal de la "versión" de SSH.
+Para corregir el desfase, se introduce git pull dentro de la terminal de la "versión" de SSH (esto se hace tras sincronizar los cambios desde la de VSCode, la que he estado editando hasta ahora, claro).
 ![sincronizacion](images/sincronizacion.png)
