@@ -11,7 +11,7 @@ source .env
 rm -rf /tmp/iaw-practica-lamp
 
 # Clonamos el repositorio de la aplicación en /tmp
-git clone https://github.com /tmp/iaw-practica-lamp
+git clone https://github.com/josejuansanchez/iaw-practica-lamp.git/tmp/iaw-practica-lamp
 
 # Limpiamos el directorio /var/www/html y copiamos el código fuente de la aplicación
 rm -rf /var/www/html/*
