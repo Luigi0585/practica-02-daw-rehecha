@@ -42,3 +42,6 @@ git clone https://github.com/josejuansanchez/iaw-practica-lamp.git /tmp/iaw-prac
 
 Con todo esto hecho y los comandos ya ejecutados, se comprueba que se puede entrar a la dirección http://54.237.14.161 sin problemas.
 ![sitioWeb](images/sitioWeb.png)
+
+Otra corrección más: se han tenido que usar los comandos git config --global user.name  y  git config --global user.email para siquiera hacer un commit desde SSH
+![git](images/git.png)
